@@ -6,7 +6,7 @@ const About = () => {
     {
       icon: BookOpen,
       title: 'Education First',
-      description: 'We believe education is the key to breaking the cycle of poverty and creating lasting change.',
+      description: 'I believe education is the key to breaking the cycle of poverty and creating lasting change.',
       color: 'from-blue-400 to-blue-600'
     },
     {
